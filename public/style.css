@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 560px; padding: 0 1rem; }
+main { text-align: center; }
+button { margin: 0.5rem; padding: 0.8rem 1.4rem; font-size: 1rem; cursor: pointer; }
+.message { background: #e6f4ea; border: 1px solid #34a853; padding: 0.8rem; border-radius: 8px; }
